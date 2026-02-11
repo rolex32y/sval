@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 5%;
+    --foreground: 0 0% 95%;
+    --card: 11 25% 20%;
+    --card-foreground: 0 0% 95%;
+    --popover: 11 25% 20%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 340 70% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 11 25% 28%;
+    --secondary-foreground: 0 0% 95%;
+    --muted: 11 15% 30%;
+    --muted-foreground: 0 0% 75%;
+    --accent: 50 90% 65%;
+    --accent-foreground: 0 0% 5%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 11 25% 25%;
+    --input: 11 25% 25%;
+    --ring: 340 70% 50%;
+    --chart-1: 340 70% 50%;
+    --chart-2: 50 90% 65%;
+    --chart-3: 11 25% 28%;
+    --chart-4: 0 0% 50%;
+    --chart-5: 11 15% 30%;
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    scroll-behavior: smooth;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .bg-gradient-radial {
+    background: radial-gradient(var(--tw-gradient-stops));
+  }
+}
